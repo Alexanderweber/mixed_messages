@@ -2,6 +2,6 @@ const quoteArr = ['Do what you can with what you have where you are - Theodore R
 const daysArr = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const moodArr = ['Happy', 'Sad', 'Angry'];
 
-console.log(quoteArr);
-console.log(daysArr);
-console.log(moodArr);
+const randomNum1 = Math.floor(Math.random() * 10);
+const randomNum2 = Math.floor(Math.random() * 7);
+const randomNum3 = Math.floor(Math.random() * 3);

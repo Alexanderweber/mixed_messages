@@ -5,3 +5,5 @@ const moodArr = ['Happy', 'Sad', 'Angry'];
 const randomNum1 = Math.floor(Math.random() * 10);
 const randomNum2 = Math.floor(Math.random() * 7);
 const randomNum3 = Math.floor(Math.random() * 3);
+
+console.log(`The following quote will help to cheer you up on this ${daysArr[randomNum2]} morning with your ${moodArr[randomNum3]}: ${quoteArr[randomNum1]}`);
